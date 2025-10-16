@@ -1,0 +1,12 @@
+{
+  "name": "foot-wear-project",
+  "version": "1.0.0",
+  "description": "init",
+  "license": "ISC",
+  "author": "Dinh Thao",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
